@@ -1,6 +1,6 @@
 cask "voxstead" do
-  version "0.3.18"
-  sha256 "d088659e246d4808ff29c64f910df1b542d0e35c6c160aea25ac735dad05b231"
+  version "0.4.0"
+  sha256 "5a069c13b7e6641d0e81e1609be117b0a016664f4a1925ced043a8aa261bd8ff"
 
   url "https://github.com/TriHerm/voxstead/releases/download/v#{version}/Voxstead-#{version}-arm64.dmg"
   name "Voxstead"
